@@ -1,0 +1,10 @@
+[Unit]
+Description=检查 RustDesk 网络与代理变化
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/.local/lib/rustdesk-keepalive/rustdesk_keepalive.py
+RuntimeDirectory=rustdesk-keepalive
+RuntimeDirectoryMode=0700
+RuntimeDirectoryPreserve=yes
+TimeoutStartSec=20s

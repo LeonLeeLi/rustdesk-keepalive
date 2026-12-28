@@ -1,0 +1,10 @@
+[Unit]
+Description=定期检查 RustDesk 网络与代理变化
+
+[Timer]
+OnStartupSec=10s
+OnUnitInactiveSec=10s
+AccuracySec=1s
+
+[Install]
+WantedBy=timers.target
